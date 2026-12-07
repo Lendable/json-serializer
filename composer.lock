@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "124bed70a456c74d0d40590948d9d922",
+    "content-hash": "8f51d12ce94dd5fbf87061486ed808c2",
     "packages": [],
     "packages-dev": [
         {
@@ -557,16 +557,16 @@
         },
         {
             "name": "infection/infection",
-            "version": "0.35.13",
+            "version": "0.35.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/infection/infection.git",
-                "reference": "e08cdeca20a9e204a904aab07fea6612582b929e"
+                "reference": "bdc3054b52ef81b4268a99fc7b91f4a1f994d2c2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/infection/infection/zipball/e08cdeca20a9e204a904aab07fea6612582b929e",
-                "reference": "e08cdeca20a9e204a904aab07fea6612582b929e",
+                "url": "https://api.github.com/repos/infection/infection/zipball/bdc3054b52ef81b4268a99fc7b91f4a1f994d2c2",
+                "reference": "bdc3054b52ef81b4268a99fc7b91f4a1f994d2c2",
                 "shasum": ""
             },
             "require": {
@@ -682,7 +682,7 @@
             ],
             "support": {
                 "issues": "https://github.com/infection/infection/issues",
-                "source": "https://github.com/infection/infection/tree/0.35.13"
+                "source": "https://github.com/infection/infection/tree/0.35.14"
             },
             "funding": [
                 {
@@ -694,8 +694,8 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-11-28T18:47:54+00:00",
-            "published-time": "2026-11-28T18:51:25+00:00"
+            "time": "2026-11-29T09:25:41+00:00",
+            "published-time": "2026-11-29T09:29:08+00:00"
         },
         {
             "name": "infection/mutator",
@@ -1449,16 +1449,16 @@
         },
         {
             "name": "phpstan/phpstan-phpunit",
-            "version": "2.1.4",
+            "version": "2.1.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpstan-phpunit.git",
-                "reference": "df82e59a70346e281fd18d43d74d62b8898bfc6f"
+                "reference": "f161708d8f2c530d4368fad51cfa98dcef80ee9c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan-phpunit/zipball/df82e59a70346e281fd18d43d74d62b8898bfc6f",
-                "reference": "df82e59a70346e281fd18d43d74d62b8898bfc6f",
+                "url": "https://api.github.com/repos/phpstan/phpstan-phpunit/zipball/f161708d8f2c530d4368fad51cfa98dcef80ee9c",
+                "reference": "f161708d8f2c530d4368fad51cfa98dcef80ee9c",
                 "shasum": ""
             },
             "require": {
@@ -1501,10 +1501,10 @@
             ],
             "support": {
                 "issues": "https://github.com/phpstan/phpstan-phpunit/issues",
-                "source": "https://github.com/phpstan/phpstan-phpunit/tree/2.1.4"
+                "source": "https://github.com/phpstan/phpstan-phpunit/tree/2.1.5"
             },
-            "time": "2026-11-26T06:29:21+00:00",
-            "published-time": "2026-11-26T07:05:51+00:00"
+            "time": "2026-11-28T23:18:07+00:00",
+            "published-time": "2026-11-29T19:06:49+00:00"
         },
         {
             "name": "phpstan/phpstan-strict-rules",
