@@ -1,4 +1,4 @@
-FROM public.ecr.aws/docker/library/php:8.4-cli-alpine@sha256:bf4d877857ea9ae399dc0a2010d17da68219ab1ffe8b327de0043753efd8ed3e AS base
+FROM public.ecr.aws/docker/library/php:8.4-cli-alpine@sha256:956b490b27ee583db3b5dc85b23dcec5103e03a87bdc32504350490349489f02 AS base
 
 ARG USER_ID=1000
 ARG GROUP_ID=1000
