@@ -31,7 +31,7 @@
     "phpstan/phpstan-phpunit": "^2.1.11",
     "phpstan/phpstan-strict-rules": "^2.1.3",
     "phpunit/phpunit": "^13.5.4",
-    "rector/rector": "^2.9.6",
+    "rector/rector": "^2.9.7",
     "thecodingmachine/safe": "^3.4.0"
   },
   "config": {
